@@ -1,4 +1,3 @@
-// import EthereumTx from 'ethereumjs-tx';
 import { signMessage } from '../../trezor/staticMethods';
 import { payloadListener } from '../../trezor/helpers';
 import {
@@ -12,11 +11,9 @@ import {
 
 import { PAYLOAD_SIGNMSG } from '../../trezor/payloads';
 
-// jest.mock('ethereumjs-tx');
 jest.mock('../../trezor/helpers');
 jest.mock('../../trezor/validators');
 jest.mock('../../trezor/normalizers');
-// jest.mock('../../utils');
 
 describe('`Trezor` Hardware Wallet Module', () => {
   describe('`signMessage()` static method', () => {
