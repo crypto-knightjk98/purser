@@ -9,8 +9,6 @@ import { TYPE_HARDWARE, SUBTYPE_TREZOR } from '../../core/types';
 
 jest.dontMock('../../trezor/class');
 
-jest.mock('hdkey');
-jest.mock('ethers/wallet');
 jest.mock('../../trezor/staticMethods');
 jest.mock('../../core/validators');
 jest.mock('../../core/normalizers');
